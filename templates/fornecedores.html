@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+
+<div class="card">
+
+<h2>🚚 Fornecedores</h2>
+
+<table>
+
+<tr>
+
+<th>ID</th>
+<th>Empresa</th>
+<th>CNPJ</th>
+<th>Produto</th>
+
+</tr>
+
+{% for fornecedor in fornecedores %}
+
+<tr>
+
+<td>{{fornecedor.id}}</td>
+<td>{{fornecedor.nome_empresa}}</td>
+<td>{{fornecedor.cnpj}}</td>
+<td>{{fornecedor.produto_fornecido}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+{% endblock %}
